@@ -41,12 +41,35 @@ public interface StorageCardTransactionManager : CardTransactionManager {
   ): StorageCardTransactionManager
 
   /**
+   * [Normative definition -- Terminal Storage Card API 2.0, Prepare Write
+   * Blocks](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#op_StorageCardTransactionManager_prepareWriteBlocks)
+   *
+   * @since 2.0.0
+   */
+  public fun prepareWriteBlocks(
+      commandId: Int,
+      fromBlockAddress: Int,
+      data: ByteArray
+  ): StorageCardTransactionManager
+
+  /**
    * [Normative definition -- Terminal Storage Card API 2.0, Prepare ST25 Read System
    * Block](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#op_StorageCardTransactionManager_prepareSt25ReadSystemBlock)
    *
    * @since 2.0.0
    */
   public fun prepareSt25ReadSystemBlock(): StorageCardTransactionManager
+
+  /**
+   * [Normative definition -- Terminal Storage Card API 2.0, Prepare ST25 Write System
+   * Block](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#op_StorageCardTransactionManager_prepareSt25WriteSystemBlock)
+   *
+   * @since 2.0.0
+   */
+  public fun prepareSt25WriteSystemBlock(
+      commandId: Int,
+      data: ByteArray
+  ): StorageCardTransactionManager
 
   /**
    * [Normative definition -- Terminal Storage Card API 2.0, Prepare MIFARE Classic Authenticate
@@ -72,28 +95,5 @@ public interface StorageCardTransactionManager : CardTransactionManager {
       blockAddress: Int,
       mifareClassicKeyType: MifareClassicKeyType,
       keyNumber: Int
-  ): StorageCardTransactionManager
-
-  /**
-   * [Normative definition -- Terminal Storage Card API 2.0, Prepare Write
-   * Blocks](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#op_StorageCardTransactionManager_prepareWriteBlocks)
-   *
-   * @since 2.0.0
-   */
-  public fun prepareWriteBlocks(
-      commandId: Int,
-      fromBlockAddress: Int,
-      data: ByteArray
-  ): StorageCardTransactionManager
-
-  /**
-   * [Normative definition -- Terminal Storage Card API 2.0, Prepare ST25 Write System
-   * Block](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#op_StorageCardTransactionManager_prepareSt25WriteSystemBlock)
-   *
-   * @since 2.0.0
-   */
-  public fun prepareSt25WriteSystemBlock(
-      commandId: Int,
-      data: ByteArray
   ): StorageCardTransactionManager
 }

@@ -21,20 +21,20 @@ import org.eclipse.keypop.reader.selection.spi.SmartCard
  */
 public interface StorageCard : SmartCard {
   /**
-   * [Normative definition -- Terminal Storage Card API 2.0, Get
-   * UID](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#op_StorageCard_getUid)
-   *
-   * @since 2.0.0
-   */
-  public fun getUid(): ByteArray
-
-  /**
    * [Normative definition -- Terminal Storage Card API 2.0, Get Product
    * Type](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#op_StorageCard_getProductType)
    *
    * @since 2.0.0
    */
   public fun getProductType(): StorageCardProductType
+
+  /**
+   * [Normative definition -- Terminal Storage Card API 2.0, Get
+   * UID](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#op_StorageCard_getUid)
+   *
+   * @since 2.0.0
+   */
+  public fun getUid(): ByteArray
 
   /**
    * [Normative definition -- Terminal Storage Card API 2.0, Get
