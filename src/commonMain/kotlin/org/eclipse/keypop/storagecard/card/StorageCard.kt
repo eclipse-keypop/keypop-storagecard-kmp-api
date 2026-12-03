@@ -53,10 +53,10 @@ public interface StorageCard : SmartCard {
   public fun getBlocks(fromBlockAddress: Int, toBlockAddress: Int): ByteArray?
 
   /**
-   * [Normative definition -- Terminal Storage Card API 2.0, Get System
-   * Block](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#op_StorageCard_getSystemBlock)
+   * [Normative definition -- Terminal Storage Card API 2.0, Get ST25 System
+   * Block](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#op_StorageCard_getSt25SystemBlock)
    *
    * @since 2.0.0
    */
-  public fun getSystemBlock(): ByteArray?
+  public fun getSt25SystemBlock(): ByteArray?
 }
