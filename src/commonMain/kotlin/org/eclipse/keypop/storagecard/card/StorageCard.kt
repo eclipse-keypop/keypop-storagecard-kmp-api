@@ -37,20 +37,20 @@ public interface StorageCard : SmartCard {
   public fun getUid(): ByteArray
 
   /**
-   * [Normative definition -- Terminal Storage Card API 2.0, Get
-   * Block](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#op_StorageCard_getBlock)
+   * [Normative definition -- Terminal Storage Card API 2.0,
+   * Block](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#op_StorageCard_block)
    *
    * @since 2.0.0
    */
-  public fun getBlock(blockAddress: Int): ByteArray?
+  public fun block(blockAddress: Int): ByteArray?
 
   /**
-   * [Normative definition -- Terminal Storage Card API 2.0, Get
-   * Blocks](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#op_StorageCard_getBlocks)
+   * [Normative definition -- Terminal Storage Card API 2.0,
+   * Blocks](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#op_StorageCard_blocks)
    *
    * @since 2.0.0
    */
-  public fun getBlocks(fromBlockAddress: Int, toBlockAddress: Int): ByteArray?
+  public fun blocks(fromBlockAddress: Int, toBlockAddress: Int): ByteArray?
 
   /**
    * [Normative definition -- Terminal Storage Card API 2.0, Get ST25 System
