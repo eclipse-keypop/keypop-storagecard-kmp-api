@@ -21,20 +21,28 @@ import org.eclipse.keypop.reader.selection.spi.SmartCard
  */
 public interface StorageCard : SmartCard {
   /**
-   * [Normative definition -- Terminal Storage Card API 2.0, Get Product
-   * Type](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#op_StorageCard_getProductType)
+   * [Normative definition -- Terminal Storage Card API 2.0,
+   * `productType`](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#prop_StorageCard_productType)
    *
    * @since 2.0.0
    */
-  public fun getProductType(): StorageCardProductType
+  public val productType: StorageCardProductType
 
   /**
-   * [Normative definition -- Terminal Storage Card API 2.0, Get
-   * UID](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#op_StorageCard_getUid)
+   * [Normative definition -- Terminal Storage Card API 2.0,
+   * `uid`](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#prop_StorageCard_uid)
    *
    * @since 2.0.0
    */
-  public fun getUid(): ByteArray
+  public val uid: ByteArray
+
+  /**
+   * [Normative definition -- Terminal Storage Card API 2.0,
+   * `st25SystemBlock`](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#prop_StorageCard_st25SystemBlock)
+   *
+   * @since 2.0.0
+   */
+  public val st25SystemBlock: ByteArray?
 
   /**
    * [Normative definition -- Terminal Storage Card API 2.0,
@@ -51,12 +59,4 @@ public interface StorageCard : SmartCard {
    * @since 2.0.0
    */
   public fun blocks(fromBlockAddress: Int, toBlockAddress: Int): ByteArray?
-
-  /**
-   * [Normative definition -- Terminal Storage Card API 2.0, Get ST25 System
-   * Block](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#op_StorageCard_getSt25SystemBlock)
-   *
-   * @since 2.0.0
-   */
-  public fun getSt25SystemBlock(): ByteArray?
 }
