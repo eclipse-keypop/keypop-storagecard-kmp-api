@@ -20,23 +20,68 @@ import kotlin.jvm.JvmName
  * @since 2.0.0
  */
 public enum class StorageCardProductType(
-    /** @since 2.0.0 */
+    /**
+     * [Normative definition -- Terminal Storage Card API 2.0,
+     * `blockCount`](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#type_StorageCardProductType)
+     *
+     * @since 2.0.0
+     */
     public val blockCount: Int,
-    /** @since 2.0.0 */
+    /**
+     * [Normative definition -- Terminal Storage Card API 2.0,
+     * `blockSize`](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#type_StorageCardProductType)
+     *
+     * @since 2.0.0
+     */
     public val blockSize: Int,
-    /** @since 2.0.0 */
+    /**
+     * [Normative definition -- Terminal Storage Card API 2.0,
+     * `hasSystemBlock`](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#type_StorageCardProductType)
+     *
+     * @since 2.0.0
+     */
     @get:JvmName("hasSystemBlock") public val hasSystemBlock: Boolean,
-    /** @since 2.0.0 */
+    /**
+     * [Normative definition -- Terminal Storage Card API 2.0,
+     * `hasWriteAcknowledgment`](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#type_StorageCardProductType)
+     *
+     * @since 2.0.0
+     */
     @get:JvmName("hasWriteAcknowledgment") public val hasWriteAcknowledgment: Boolean,
-    /** @since 2.0.0 */
+    /**
+     * [Normative definition -- Terminal Storage Card API 2.0,
+     * `hasAuthentication`](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#type_StorageCardProductType)
+     *
+     * @since 2.0.0
+     */
     @get:JvmName("hasAuthentication") public val hasAuthentication: Boolean
 ) {
-  /** @since 2.0.0 */
+  /**
+   * [Normative definition -- Terminal Storage Card API 2.0,
+   * `MIFARE_ULTRALIGHT`](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#type_StorageCardProductType)
+   *
+   * @since 2.0.0
+   */
   MIFARE_ULTRALIGHT(16, 4, false, true, false),
-  /** @since 2.0.0 */
+  /**
+   * [Normative definition -- Terminal Storage Card API 2.0,
+   * `MIFARE_CLASSIC_1K`](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#type_StorageCardProductType)
+   *
+   * @since 2.0.0
+   */
   MIFARE_CLASSIC_1K(64, 16, false, true, true),
-  /** @since 2.0.0 */
+  /**
+   * [Normative definition -- Terminal Storage Card API 2.0,
+   * `MIFARE_CLASSIC_4K`](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#type_StorageCardProductType)
+   *
+   * @since 2.0.0
+   */
   MIFARE_CLASSIC_4K(256, 16, false, true, true),
-  /** @since 2.0.0 */
+  /**
+   * [Normative definition -- Terminal Storage Card API 2.0,
+   * `ST25_SRT512`](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#type_StorageCardProductType)
+   *
+   * @since 2.0.0
+   */
   ST25_SRT512(16, 4, true, false, false)
 }

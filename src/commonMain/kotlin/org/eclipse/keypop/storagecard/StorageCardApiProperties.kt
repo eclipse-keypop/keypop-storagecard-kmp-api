@@ -18,6 +18,11 @@ package org.eclipse.keypop.storagecard
  * @since 2.0.0
  */
 public object StorageCardApiProperties {
-  /** @since 2.0.0 */
+  /**
+   * [Normative definition -- Terminal Storage Card API 2.0,
+   * `VERSION`](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#type_StorageCardApiProperties)
+   *
+   * @since 2.0.0
+   */
   public const val VERSION: String = "2.0"
 }

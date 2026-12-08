@@ -18,8 +18,18 @@ package org.eclipse.keypop.storagecard
  * @since 2.0.0
  */
 public enum class MifareClassicKeyType {
-  /** @since 2.0.0 */
+  /**
+   * [Normative definition -- Terminal Storage Card API 2.0,
+   * `KEY_A`](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#type_MifareClassicKeyType)
+   *
+   * @since 2.0.0
+   */
   KEY_A,
-  /** @since 2.0.0 */
+  /**
+   * [Normative definition -- Terminal Storage Card API 2.0,
+   * `KEY_B`](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#type_MifareClassicKeyType)
+   *
+   * @since 2.0.0
+   */
   KEY_B
 }

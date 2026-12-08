@@ -23,6 +23,11 @@ import org.eclipse.keypop.storagecard.card.StorageCardProductType
 public data class StorageCardSecuritySettings
 @JvmOverloads
 constructor(
-    /** @since 2.0.0 */
+    /**
+     * [Normative definition -- Terminal Storage Card API 2.0,
+     * `readCommandMaxDurationsUs`](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#type_StorageCardSecuritySettings)
+     *
+     * @since 2.0.0
+     */
     val readCommandMaxDurationsUs: Map<StorageCardProductType, Long> = emptyMap()
 )
