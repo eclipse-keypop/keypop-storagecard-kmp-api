@@ -24,7 +24,7 @@ public data class StorageCardSecuritySettings
 @JvmOverloads
 constructor(
     /**
-     * [Normative definition -- Terminal Storage Card API 2.0,
+     * [Normative definition -- Terminal Storage Card API 2.0, Storage Card Security Settings, row
      * `readCommandMaxDurationsUs`](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#type_StorageCardSecuritySettings)
      *
      * @since 2.0.0
