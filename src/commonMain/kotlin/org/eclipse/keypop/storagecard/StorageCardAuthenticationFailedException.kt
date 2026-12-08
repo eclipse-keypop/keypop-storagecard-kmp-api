@@ -11,13 +11,14 @@
  ************************************************************************************** */
 package org.eclipse.keypop.storagecard
 
+import kotlin.jvm.JvmOverloads
+
 /**
  * [Normative definition -- Terminal Storage Card API 2.0, Storage Card Authentication
  * Failed](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#type_StorageCardAuthenticationFailed)
  *
  * @since 2.0.0
  */
-public open class StorageCardAuthenticationFailedException(
-    message: String,
-    cause: Throwable? = null
-) : RuntimeException(message, cause)
+public open class StorageCardAuthenticationFailedException
+@JvmOverloads
+constructor(message: String, cause: Throwable? = null) : RuntimeException(message, cause)

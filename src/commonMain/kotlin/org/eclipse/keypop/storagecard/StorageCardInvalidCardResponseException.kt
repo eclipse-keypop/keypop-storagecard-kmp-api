@@ -11,6 +11,7 @@
  ************************************************************************************** */
 package org.eclipse.keypop.storagecard
 
+import kotlin.jvm.JvmOverloads
 import org.eclipse.keypop.reader.InvalidCardResponseException
 
 /**
@@ -19,7 +20,7 @@ import org.eclipse.keypop.reader.InvalidCardResponseException
  *
  * @since 2.0.0
  */
-public open class StorageCardInvalidCardResponseException(
-    message: String,
-    cause: Throwable? = null
-) : InvalidCardResponseException(message, cause)
+public open class StorageCardInvalidCardResponseException
+@JvmOverloads
+constructor(message: String, cause: Throwable? = null) :
+    InvalidCardResponseException(message, cause)

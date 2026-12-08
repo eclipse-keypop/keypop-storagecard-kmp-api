@@ -11,6 +11,7 @@
  ************************************************************************************** */
 package org.eclipse.keypop.storagecard.transaction
 
+import kotlin.jvm.JvmOverloads
 import org.eclipse.keypop.storagecard.card.StorageCardProductType
 
 /**
@@ -19,7 +20,9 @@ import org.eclipse.keypop.storagecard.card.StorageCardProductType
  *
  * @since 2.0.0
  */
-public data class StorageCardSecuritySettings(
+public data class StorageCardSecuritySettings
+@JvmOverloads
+constructor(
     /** @since 2.0.0 */
     val readCommandMaxDurationsUs: Map<StorageCardProductType, Long> = emptyMap()
 )

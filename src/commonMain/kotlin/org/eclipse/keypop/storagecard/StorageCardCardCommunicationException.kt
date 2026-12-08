@@ -11,6 +11,7 @@
  ************************************************************************************** */
 package org.eclipse.keypop.storagecard
 
+import kotlin.jvm.JvmOverloads
 import org.eclipse.keypop.reader.CardCommunicationException
 
 /**
@@ -19,5 +20,6 @@ import org.eclipse.keypop.reader.CardCommunicationException
  *
  * @since 2.0.0
  */
-public open class StorageCardCardCommunicationException(message: String, cause: Throwable? = null) :
-    CardCommunicationException(message, cause)
+public open class StorageCardCardCommunicationException
+@JvmOverloads
+constructor(message: String, cause: Throwable? = null) : CardCommunicationException(message, cause)

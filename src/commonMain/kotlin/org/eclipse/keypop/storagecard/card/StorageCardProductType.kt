@@ -11,6 +11,8 @@
  ************************************************************************************** */
 package org.eclipse.keypop.storagecard.card
 
+import kotlin.jvm.JvmName
+
 /**
  * [Normative definition -- Terminal Storage Card API 2.0, Storage Card Product
  * Type](https://docs.terminal-api.calypsonet.org/storagecard/latest-2.0/#type_StorageCardProductType)
@@ -23,11 +25,11 @@ public enum class StorageCardProductType(
     /** @since 2.0.0 */
     public val blockSize: Int,
     /** @since 2.0.0 */
-    public val hasSystemBlock: Boolean,
+    @get:JvmName("hasSystemBlock") public val hasSystemBlock: Boolean,
     /** @since 2.0.0 */
-    public val hasWriteAcknowledgment: Boolean,
+    @get:JvmName("hasWriteAcknowledgment") public val hasWriteAcknowledgment: Boolean,
     /** @since 2.0.0 */
-    public val hasAuthentication: Boolean
+    @get:JvmName("hasAuthentication") public val hasAuthentication: Boolean
 ) {
   /** @since 2.0.0 */
   MIFARE_ULTRALIGHT(16, 4, false, true, false),
