@@ -12,6 +12,7 @@
 package org.eclipse.keypop.storagecard
 
 import kotlin.jvm.JvmOverloads
+import org.eclipse.keypop.reader.TerminalApiException
 
 /**
  * [Normative definition -- Terminal Storage Card API 2.0, Storage Card Authentication
@@ -21,4 +22,4 @@ import kotlin.jvm.JvmOverloads
  */
 public open class StorageCardAuthenticationFailedException
 @JvmOverloads
-constructor(message: String, cause: Throwable? = null) : RuntimeException(message, cause)
+constructor(message: String, cause: Throwable? = null) : TerminalApiException(message, cause)
